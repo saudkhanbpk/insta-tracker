@@ -26,11 +26,11 @@
     "web-vitals": "^2.1.4"
   },
   "scripts": {
-    "start": "react-scripts start",
-    "build": "react-scripts build",
-    "dev": "concurrently \"npm run start:frontend\" \"npm run start:backend\"",
-    "start:frontend": "react-scripts start",
-    "start:backend": "node src/server.js",
+    "start": "node init && react-scripts start",
+    "build": "node init && react-scripts build",
+    "dev": "node init && concurrently \"npm run start:frontend\" \"npm run start:backend\"",
+    "start:frontend": "node init && react-scripts start",
+    "start:backend": "node init && node src/server.js",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },
